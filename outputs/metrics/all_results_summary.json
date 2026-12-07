@@ -1,0 +1,225 @@
+{
+  "runtime_seconds": 72.41,
+  "verification": {
+    "energy_conservation_max_rel_drift": 1.24879674416588e-15,
+    "reciprocity_rel_l2_error": 1.573967850238623e-15,
+    "absorbing_boundaries": [
+      {
+        "boundary": "dirichlet",
+        "reflection_energy_ratio": 1.0513310726738998,
+        "reflection_attenuation_db": -0.21739500418142668,
+        "residual_domain_energy_ratio": 0.9574299431159082
+      },
+      {
+        "boundary": "mur1",
+        "reflection_energy_ratio": 0.0002649246178822214,
+        "reflection_attenuation_db": 35.76877683402864,
+        "residual_domain_energy_ratio": 0.0004250895780594626
+      },
+      {
+        "boundary": "mur2",
+        "reflection_energy_ratio": 1.688627025515179e-05,
+        "reflection_attenuation_db": 47.72466264370989,
+        "residual_domain_energy_ratio": 7.682393999255566e-06
+      },
+      {
+        "boundary": "sponge",
+        "reflection_energy_ratio": 2.6172879221887508e-05,
+        "reflection_attenuation_db": 45.82148498934561,
+        "residual_domain_energy_ratio": 1.0556268127096535e-05
+      }
+    ],
+    "convergence_1d_order2_final_rate": 1.999062931610995,
+    "convergence_1d_order4_final_rate": 3.9950353430960055,
+    "convergence_2d_order2_final_rate": 1.9913285831003906,
+    "convergence_2d_order4_final_rate": 3.9476565382365747
+  },
+  "experiment_1_localization_trm": {
+    "showcase_srp_hom_err_mm": 0.0,
+    "showcase_trm_hom_err_mm": 28.28427124746185,
+    "showcase_srp_het_err_mm": 114.01754250991385,
+    "showcase_trm_het_err_mm": 10.000000000000009,
+    "benchmark_summary": [
+      {
+        "medium": "Homogeneous",
+        "snr_db": "Clean",
+        "srp_error_mm_mean": 3.9882673602026757,
+        "srp_error_mm_median": 4.188642217901043,
+        "trm_error_mm_mean": 21.57611841673508,
+        "trm_error_mm_median": 14.402410152175806
+      },
+      {
+        "medium": "Homogeneous",
+        "snr_db": "10 dB",
+        "srp_error_mm_mean": 4.754058856051499,
+        "srp_error_mm_median": 4.292534502221891,
+        "trm_error_mm_mean": 25.57828154787796,
+        "trm_error_mm_median": 16.128404129572683
+      },
+      {
+        "medium": "Homogeneous",
+        "snr_db": "3 dB",
+        "srp_error_mm_mean": 7.725248832621153,
+        "srp_error_mm_median": 5.224507840650228,
+        "trm_error_mm_mean": 27.1508274376258,
+        "trm_error_mm_median": 10.748856901628036
+      },
+      {
+        "medium": "Heterogeneous",
+        "snr_db": "Clean",
+        "srp_error_mm_mean": 64.90772765214359,
+        "srp_error_mm_median": 52.89085040824542,
+        "trm_error_mm_mean": 33.17623520855103,
+        "trm_error_mm_median": 16.26413893348547
+      },
+      {
+        "medium": "Heterogeneous",
+        "snr_db": "10 dB",
+        "srp_error_mm_mean": 65.99637601330299,
+        "srp_error_mm_median": 62.38356090903071,
+        "trm_error_mm_mean": 31.82126052988277,
+        "trm_error_mm_median": 17.648547224079174
+      },
+      {
+        "medium": "Heterogeneous",
+        "snr_db": "3 dB",
+        "srp_error_mm_mean": 80.45129129876685,
+        "srp_error_mm_median": 52.60839026382309,
+        "trm_error_mm_mean": 29.911441656616887,
+        "trm_error_mm_median": 13.060466415025786
+      }
+    ],
+    "ml_rf_mean_error_mm": 35.13898901504921,
+    "ml_rf_median_error_mm": 24.416446493246138,
+    "ml_mlp_mean_error_mm": 38.9035141150893,
+    "ml_waveform_classification_accuracy": 0.6888888888888889
+  },
+  "experiment_2_wave_reservoir": {
+    "waveform_results": [
+      {
+        "snr_db": "Clean",
+        "model": "Raw Signal + Linear",
+        "accuracy": 0.4305555555555556
+      },
+      {
+        "snr_db": "Clean",
+        "model": "Raw Intensity + Linear",
+        "accuracy": 0.4722222222222222
+      },
+      {
+        "snr_db": "Clean",
+        "model": "Discrete ESN (24 nodes)",
+        "accuracy": 1.0
+      },
+      {
+        "snr_db": "Clean",
+        "model": "Wave-FDTD (Linear u)",
+        "accuracy": 0.9722222222222222
+      },
+      {
+        "snr_db": "Clean",
+        "model": "Wave-FDTD (Intensity u^2)",
+        "accuracy": 0.9583333333333334
+      },
+      {
+        "snr_db": "25 dB",
+        "model": "Raw Signal + Linear",
+        "accuracy": 0.4166666666666667
+      },
+      {
+        "snr_db": "25 dB",
+        "model": "Raw Intensity + Linear",
+        "accuracy": 0.4722222222222222
+      },
+      {
+        "snr_db": "25 dB",
+        "model": "Discrete ESN (24 nodes)",
+        "accuracy": 1.0
+      },
+      {
+        "snr_db": "25 dB",
+        "model": "Wave-FDTD (Linear u)",
+        "accuracy": 0.875
+      },
+      {
+        "snr_db": "25 dB",
+        "model": "Wave-FDTD (Intensity u^2)",
+        "accuracy": 0.8888888888888888
+      },
+      {
+        "snr_db": "15 dB",
+        "model": "Raw Signal + Linear",
+        "accuracy": 0.4305555555555556
+      },
+      {
+        "snr_db": "15 dB",
+        "model": "Raw Intensity + Linear",
+        "accuracy": 0.4305555555555556
+      },
+      {
+        "snr_db": "15 dB",
+        "model": "Discrete ESN (24 nodes)",
+        "accuracy": 1.0
+      },
+      {
+        "snr_db": "15 dB",
+        "model": "Wave-FDTD (Linear u)",
+        "accuracy": 0.8194444444444444
+      },
+      {
+        "snr_db": "15 dB",
+        "model": "Wave-FDTD (Intensity u^2)",
+        "accuracy": 0.8888888888888888
+      },
+      {
+        "snr_db": "8 dB",
+        "model": "Raw Signal + Linear",
+        "accuracy": 0.4305555555555556
+      },
+      {
+        "snr_db": "8 dB",
+        "model": "Raw Intensity + Linear",
+        "accuracy": 0.4166666666666667
+      },
+      {
+        "snr_db": "8 dB",
+        "model": "Discrete ESN (24 nodes)",
+        "accuracy": 0.9861111111111112
+      },
+      {
+        "snr_db": "8 dB",
+        "model": "Wave-FDTD (Linear u)",
+        "accuracy": 0.7777777777777778
+      },
+      {
+        "snr_db": "8 dB",
+        "model": "Wave-FDTD (Intensity u^2)",
+        "accuracy": 0.8611111111111112
+      }
+    ],
+    "narma10_nrmse_direct": 1.2881047265694119,
+    "narma10_nrmse_esn": 0.7090939281603881,
+    "narma10_nrmse_wave": 0.9099193134489643
+  },
+  "experiment_3_ndt_inversion": {
+    "model_comparison": [
+      {
+        "model": "Physics Features + RandomForest",
+        "classification_accuracy": 0.8260869565217391,
+        "macro_f1": 0.8253968253968254,
+        "mean_loc_error_mm": 43.82695011842408,
+        "median_loc_error_mm": 39.13050004900518
+      },
+      {
+        "model": "End-to-End 1D-CNN (PyTorch)",
+        "classification_accuracy": 0.9565217391304348,
+        "macro_f1": 0.9554966106690246,
+        "mean_loc_error_mm": 30.90105438232422,
+        "median_loc_error_mm": 28.304733276367188
+      }
+    ],
+    "cnn_radius_mae_mm": 11.532127857208252,
+    "n_train": 206,
+    "n_test": 69
+  }
+}

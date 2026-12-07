@@ -1,0 +1,4 @@
+model,nrmse
+"Memoryless Direct (x, x^2)",1.2881047265694119
+Discrete ESN (24 nodes),0.7090939281603881
+Wave-FDTD Reservoir (24 probes),0.9099193134489643

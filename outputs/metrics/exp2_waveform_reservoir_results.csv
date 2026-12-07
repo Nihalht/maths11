@@ -1,0 +1,21 @@
+snr_db,model,accuracy
+Clean,Raw Signal + Linear,0.4305555555555556
+Clean,Raw Intensity + Linear,0.4722222222222222
+Clean,Discrete ESN (24 nodes),1.0
+Clean,Wave-FDTD (Linear u),0.9722222222222222
+Clean,Wave-FDTD (Intensity u^2),0.9583333333333334
+25 dB,Raw Signal + Linear,0.4166666666666667
+25 dB,Raw Intensity + Linear,0.4722222222222222
+25 dB,Discrete ESN (24 nodes),1.0
+25 dB,Wave-FDTD (Linear u),0.875
+25 dB,Wave-FDTD (Intensity u^2),0.8888888888888888
+15 dB,Raw Signal + Linear,0.4305555555555556
+15 dB,Raw Intensity + Linear,0.4305555555555556
+15 dB,Discrete ESN (24 nodes),1.0
+15 dB,Wave-FDTD (Linear u),0.8194444444444444
+15 dB,Wave-FDTD (Intensity u^2),0.8888888888888888
+8 dB,Raw Signal + Linear,0.4305555555555556
+8 dB,Raw Intensity + Linear,0.4166666666666667
+8 dB,Discrete ESN (24 nodes),0.9861111111111112
+8 dB,Wave-FDTD (Linear u),0.7777777777777778
+8 dB,Wave-FDTD (Intensity u^2),0.8611111111111112
